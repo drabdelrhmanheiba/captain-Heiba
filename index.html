@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>كابتن هيبه | Captain Heiba</title>
+<meta name="claude:search" content="Bilingual Arabic and English landing page for Captain Heiba, an online fitness and diet coach in Egypt. Shows two 3-month coaching packages (Advanced and VIP) with prices, how to subscribe, payment by InstaPay or Vodafone Cash, FAQ, a calorie and macros calculator, and a WhatsApp contact button. Similar to a personal trainer website.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#FBFAF7;--ink:#10272B;--muted:#55666A;--teal:#0B4F4A;--coral:#CF3F26;--card:#fff;--line:#E2E0D8;--soft:#EEF3F1}
+:root:not([data-theme="light"]){color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C1A1C;--ink:#EDF1EF;--muted:#9DB0AD;--card:#12262A;--line:#23393D;--soft:#12262A;--coral:#E8553A}}
+:root[data-theme="dark"]{--bg:#0C1A1C;--ink:#EDF1EF;--muted:#9DB0AD;--card:#12262A;--line:#23393D;--soft:#12262A;--coral:#E8553A}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Cairo,system-ui,sans-serif;line-height:1.7;font-size:17px}
+html[lang=ar] .en,html[lang=en] .ar{display:none}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:11}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.logo{font-weight:900;font-size:21px;text-decoration:none;letter-spacing:-.01em}
+.logo i{font-style:normal;color:var(--coral)}
+nav{display:flex;gap:22px;font-weight:600;font-size:15px}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--ink)}
+.tools{display:flex;gap:8px;align-items:center}
+.btn{display:inline-block;border:0;border-radius:10px;padding:12px 22px;font:800 16px Cairo,sans-serif;text-decoration:none;cursor:pointer;background:var(--coral);color:#fff;text-align:center}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn.sm{padding:7px 14px;font-size:14px}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.hero{padding:64px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+h1{font-size:clamp(34px,5.4vw,62px);line-height:1.2;font-weight:900;margin:0 0 18px;letter-spacing:-.02em}
+.lead{color:var(--muted);font-size:19px;max-width:34em;margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.check{background:var(--teal);color:#fff;border-radius:18px;padding:26px}
+.check h3{margin:0 0 14px;font-size:19px}
+.check ul{list-style:none;margin:0;padding:0}
+.check li{display:flex;gap:12px;align-items:center;padding:11px 0;border-top:1px solid rgba(255,255,255,.18);font-weight:600}
+.check li::before{content:"✓";display:grid;place-items:center;flex:none;width:26px;height:26px;border-radius:50%;background:#fff;color:var(--teal);font-weight:900;font-size:14px}
+section{padding:64px 0}
+.alt{background:var(--soft)}
+h2{font-size:clamp(26px,3.6vw,40px);line-height:1.25;font-weight:900;margin:0 0 10px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 36px;max-width:40em}
+.grid4{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.feat h3{margin:0 0 6px;font-size:20px}.feat p{margin:0;color:var(--muted)}
+.pk{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;align-items:stretch}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:30px;display:flex;flex-direction:column}
+.card.hot{background:var(--teal);color:#fff;border-color:var(--teal)}
+.tag{align-self:flex-start;font-weight:800;font-size:13px;padding:3px 12px;border-radius:99px;background:var(--soft);color:var(--teal);margin-bottom:12px}
+.hot .tag{background:var(--coral);color:#fff}
+.tag.star{background:#F5B301;color:#2B1F00;box-shadow:0 0 0 4px rgba(245,179,1,.25)}
+.card h3{margin:0;font-size:26px}
+.card .d{margin:4px 0 18px;opacity:.8}
+.price{font-size:46px;font-weight:900;line-height:1.1}
+.price small{font-size:16px;font-weight:600;opacity:.75}
+.old{margin:2px 0 18px;opacity:.7}.old s{margin-inline-end:8px}
+.off{font-weight:800;color:var(--coral)}.hot .off{color:#FFB4A3}
+.card ul{list-style:none;padding:0;margin:0 0 26px;flex:1}
+.card li{padding:7px 0;padding-inline-start:28px;position:relative}
+.card li::before{content:"✓";position:absolute;inset-inline-start:0;font-weight:900;color:var(--coral)}
+.hot li::before{color:#8FE3D3}
+.hot .btn{background:#fff;color:var(--teal)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:36px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;counter-increment:s}
+.step::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--coral);color:#fff;font-weight:900;margin-bottom:10px}
+.step h3{margin:0 0 4px;font-size:18px}.step p{margin:0;color:var(--muted);font-size:15px}
+.pay{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.pm{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.pm h3{margin:0 0 4px}.pm p{margin:0 0 14px;color:var(--muted);font-size:15px}
+.num{display:flex;gap:10px;align-items:center;flex-wrap:wrap;direction:ltr;justify-content:flex-start}
+.num code{font:800 20px/1 Cairo,monospace;letter-spacing:.04em}
+#calc{border-top:1px solid var(--line)}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.cf{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cf label{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:15px}
+.cf .full{grid-column:1/-1}
+.cf input,.cf select{font:600 16px Cairo,sans-serif;padding:10px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.cf input:focus-visible,.cf select:focus-visible{outline:3px solid var(--coral);outline-offset:1px}
+.res{background:var(--teal);color:#fff;border-radius:18px;padding:26px;min-height:200px}
+.res h3{margin:0 0 6px;font-size:20px}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:14px 0}
+.tile{background:rgba(255,255,255,.12);border-radius:12px;padding:14px}
+.tile b{display:block;font-size:30px;line-height:1.1;font-weight:900}
+.tile span{font-size:14px;opacity:.85}
+.res .nt{font-size:14px;opacity:.8;margin:0 0 14px}
+.res .btn{background:#fff;color:var(--teal)}
+.err{margin:0;color:#FFD3C8;font-weight:700}
+@media(max-width:820px){.cg{grid-template-columns:1fr}}
+.fine{margin-top:22px;text-align:center}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+summary{cursor:pointer;padding:16px 20px;font-weight:800;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";font-size:22px;line-height:1;color:var(--coral)}
+details[open] summary::after{content:"−"}
+details p{margin:0;padding:0 20px 18px;color:var(--muted)}
+.end{text-align:center;background:var(--teal);color:#fff}
+.end .sub{margin-inline:auto;color:#cfe3df}
+.end .btn{background:#fff;color:var(--teal)}
+footer{padding:26px 0;color:var(--muted);font-size:14px;text-align:center}
+.toast{position:fixed;inset-inline:0;bottom:calc(22px + env(safe-area-inset-bottom,0px));margin:auto;width:max-content;background:var(--ink);color:var(--bg);padding:8px 18px;border-radius:99px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+@media(max-width:820px){
+nav{display:none}.hero .wrap,.pk,.steps,.pay,.grid4{grid-template-columns:1fr}.hero{padding:40px 0}section{padding:48px 0}.card{padding:24px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toast{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#top"><span class="ar">كابتن <i>هيبه</i></span><span class="en">Captain <i>Heiba</i></span></a>
+<nav>
+<a href="#features"><span class="ar">المميزات</span><span class="en">Features</span></a>
+<a href="#packages"><span class="ar">الباقات</span><span class="en">Packages</span></a>
+<a href="#calc"><span class="ar">الحاسبة</span><span class="en">Calculator</span></a>
+<a href="#payment"><span class="ar">الاشتراك</span><span class="en">Subscribe</span></a>
+<a href="#faq"><span class="ar">الأسئلة</span><span class="en">FAQ</span></a>
+</nav>
+<div class="tools">
+<button class="btn ghost sm" id="lang" type="button"><span class="ar">English</span><span class="en">العربية</span></button>
+<a class="btn sm wa" href="#" data-ar="أهلاً كابتن هيبه، عايز أستفسر عن الباقات." data-en="Hi Captain Heiba, I have a question about the packages."><span class="ar">واتساب</span><span class="en">WhatsApp</span></a>
+</div>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div>
+<h1><span class="ar">خطة تتصمم ليك، وكابتن بيتابعك بنفسه.</span><span class="en">A plan built for you. A coach who follows up himself.</span></h1>
+<p class="lead"><span class="ar">تمرين وتغذية مخصصين لهدفك ولمواعيد يومك، مع متابعة أسبوعية ورد خلال 24 ساعة مباشرة من كابتن هيبه.</span><span class="en">Training and nutrition matched to your goal and your daily schedule, with weekly check-ins and replies within 24 hours, directly from Captain Heiba.</span></p>
+<div class="cta">
+<a class="btn" href="#packages"><span class="ar">شوف الباقات والأسعار</span><span class="en">See packages and prices</span></a>
+<a class="btn ghost wa" href="#" data-ar="أهلاً كابتن هيبه، عايز أبدأ معاك." data-en="Hi Captain Heiba, I want to start coaching with you."><span class="ar">كلمني على واتساب</span><span class="en">Message me on WhatsApp</span></a>
+</div>
+</div>
+<aside class="check" aria-label="Weekly check-in">
+<h3><span class="ar">كل أسبوع بتبعتلي:</span><span class="en">Every week you send me:</span></h3>
+<ul>
+<li><span class="ar">وزنك وقياساتك</span><span class="en">Your weight and measurements</span></li>
+<li><span class="ar">صور التقدم</span><span class="en">Progress photos</span></li>
+<li><span class="ar">أي أسئلة أو ملاحظات</span><span class="en">Any questions or notes</span></li>
+<li><span class="ar">وأنا برد وأعدل الخطة</span><span class="en">I reply and adjust your plan</span></li>
+</ul>
+</aside>
+</div></div>
+
+<section class="alt" id="features"><div class="wrap">
+<h2><span class="ar">كل باقة فيها إيه؟</span><span class="en">What every package includes</span></h2>
+<p class="sub"><span class="ar">مفيش نماذج جاهزة. كل خطة بتتعمل على حسب هدفك وجسمك.</span><span class="en">No ready-made templates. Every plan is built around your goal and your body.</span></p>
+<div class="grid4">
+<div class="feat"><h3><span class="ar">خطة تمرين مخصصة</span><span class="en">Customized workout plan</span></h3><p><span class="ar">على حسب مستواك وهدفك وعدد أيام تمرينك في الأسبوع.</span><span class="en">Matched to your level, your goal and the days you can train.</span></p></div>
+<div class="feat"><h3><span class="ar">خطة تغذية مخصصة</span><span class="en">Customized diet plan</span></h3><p><span class="ar">سعرات وماكروز محسوبة، وبتناسب أكلك وميزانيتك.</span><span class="en">Calories and macros calculated to fit your food and your budget.</span></p></div>
+<div class="feat"><h3><span class="ar">بدائل غذائية وحاسبة BMI</span><span class="en">Food alternatives and BMI calculator</span></h3><p><span class="ar">بدّل أي وجبة بسهولة من غير ما تبوّظ الخطة.</span><span class="en">Swap any meal without breaking your plan.</span></p></div>
+<div class="feat"><h3><span class="ar">مكملات وكتاب وصفات</span><span class="en">Supplements and recipes e-book</span></h3><p><span class="ar">توصيات المكملات المناسبة، وكتاب وصفات طبخ صحية.</span><span class="en">Supplement recommendations and an e-book of healthy cooking recipes.</span></p></div>
+</div>
+</div></section>
+
+<section id="packages"><div class="wrap">
+<h2><span class="ar">اختار باقتك</span><span class="en">Choose your package</span></h2>
+<p class="sub"><span class="ar">كل باقة مدتها 3 شهور.</span><span class="en">Each package runs for 3 months.</span></p>
+<div class="pk">
+<div class="card hot">
+
+<h3><span class="ar">الباقة المتقدمة</span><span class="en">Advanced package</span></h3>
+<p class="d"><span class="ar">متابعة 1:1 حصرية مباشرة مع كابتن هيبه.</span><span class="en">Exclusive 1:1 coaching, follow-ups and check-ins directly with Captain Heiba.</span></p>
+<div class="price">999 <small><span class="ar">جنيه / 3 شهور</span><span class="en">EGP / 3 months</span></small></div>
+<div class="old"><s>2,400</s> <span class="off"><span class="ar">خصم 41%</span><span class="en">41% off</span></span></div>
+<ul>
+<li><span class="ar">خطة تمرين مخصصة</span><span class="en">Customized workout plan</span></li>
+<li><span class="ar">خطة تغذية مخصصة</span><span class="en">Customized diet plan</span></li>
+<li><span class="ar">رد خلال 24 ساعة (مباشرة من كابتن هيبه)</span><span class="en">24-hour response (Captain Heiba direct)</span></li>
+<li><span class="ar">متابعة أسبوعية (مباشرة من كابتن هيبه)</span><span class="en">Weekly check-ins and follow-up (Captain Heiba direct)</span></li>
+<li><span class="ar">بدائل غذائية وحاسبة BMI</span><span class="en">Food alternatives and BMI calculator</span></li>
+<li><span class="ar">توصيات المكملات</span><span class="en">Supplement recommendations</span></li>
+<li><span class="ar">كتاب وصفات الطبخ</span><span class="en">Cooking recipes e-book</span></li>
+</ul>
+<a class="btn wa" href="#payment" data-ar="أهلاً كابتن هيبه، عايز أشترك في الباقة المتقدمة (3 شهور - 999 جنيه)." data-en="Hi Captain Heiba, I want to subscribe to the Advanced package (3 months, 999 EGP)."><span class="ar">اشترك في المتقدمة</span><span class="en">Choose Advanced</span></a>
+</div>
+<div class="card">
+<span class="tag star"><span class="ar">أعلى معدل تحول</span><span class="en">Highest transformation rate</span></span>
+<h3><span class="ar">باقة VIP</span><span class="en">VIP package</span></h3>
+<p class="d"><span class="ar">أولوية يومية، ومكالمات صوت وفيديو.</span><span class="en">Priority daily access, phone and video calls.</span></p>
+<div class="price">2,200 <small><span class="ar">جنيه / 3 شهور</span><span class="en">EGP / 3 months</span></small></div>
+<div class="old"><s>4,999</s></div>
+<ul>
+<li><span class="ar">خطة تمرين مخصصة</span><span class="en">Customized workout plan</span></li>
+<li><span class="ar">خطة تغذية مخصصة</span><span class="en">Customized diet plan</span></li>
+<li><span class="ar">متابعة أسبوعية مع كابتن هيبه</span><span class="en">Weekly check-ins and follow-up with Captain Heiba</span></li>
+<li><span class="ar">بدائل غذائية وحاسبة BMI</span><span class="en">Food alternatives and BMI calculator</span></li>
+<li><span class="ar">توصيات المكملات</span><span class="en">Supplement recommendations</span></li>
+<li><span class="ar">كتاب وصفات الطبخ</span><span class="en">Cooking recipes e-book</span></li>
+<li><span class="ar">مكالمات هاتف وفيديو مباشرة مع كابتن هيبه</span><span class="en">Direct phone and video calls with Captain Heiba</span></li>
+</ul>
+<a class="btn wa" href="#payment" data-ar="أهلاً كابتن هيبه، عايز أشترك في باقة VIP (3 شهور - 2,200 جنيه)." data-en="Hi Captain Heiba, I want to subscribe to the VIP package (3 months, 2,200 EGP)."><span class="ar">اشترك في VIP</span><span class="en">Choose VIP</span></a>
+</div>
+</div>
+</div></section>
+
+<section id="calc"><div class="wrap">
+<h2><span class="ar">حاسبة السعرات والماكروز</span><span class="en">Calorie and macros calculator</span></h2>
+<p class="sub"><span class="ar">اكتب بياناتك واعرف احتياجك اليومي من السعرات والبروتين والكارب والدهون.</span><span class="en">Enter your details to see your daily calories, protein, carbs and fat.</span></p>
+<div class="cg">
+<div class="cf">
+<label><span class="ar">النوع</span><span class="en">Sex</span><select id="c-sex"></select></label>
+<label><span class="ar">السن</span><span class="en">Age</span><input id="c-age" type="number" inputmode="numeric" min="14" max="80" placeholder="25"></label>
+<label><span class="ar">الوزن (كجم)</span><span class="en">Weight (kg)</span><input id="c-w" type="number" inputmode="decimal" min="30" max="250" placeholder="80"></label>
+<label><span class="ar">الطول (سم)</span><span class="en">Height (cm)</span><input id="c-h" type="number" inputmode="numeric" min="120" max="230" placeholder="175"></label>
+<label class="full"><span class="ar">مستوى النشاط</span><span class="en">Activity level</span><select id="c-act"></select></label>
+<label class="full"><span class="ar">هدفك</span><span class="en">Your goal</span><select id="c-goal"></select></label>
+<button class="btn full" type="button" id="c-go"><span class="ar">احسب</span><span class="en">Calculate</span></button>
+</div>
+<div class="res" id="c-out" aria-live="polite"><h3><span class="ar">نتيجتك هتظهر هنا</span><span class="en">Your result will appear here</span></h3><p class="nt"><span class="ar">املا البيانات واضغط احسب.</span><span class="en">Fill in your details and press Calculate.</span></p></div>
+</div>
+</div></section>
+
+<section class="alt" id="payment"><div class="wrap">
+<h2><span class="ar">ازاي تشترك؟ 3 خطوات</span><span class="en">How to subscribe in 3 steps</span></h2>
+<p class="sub"><span class="ar">حوّل المبلغ، وابعتلي الإيصال، وهبعتلك الاستمارة.</span><span class="en">Transfer the amount, send me the receipt, and I will send you the assessment form.</span></p>
+<div class="steps">
+<div class="step"><h3><span class="ar">اختار باقتك وحوّل</span><span class="en">Pick a package and transfer</span></h3><p><span class="ar">حوّل قيمة الباقة بإنستاباي أو فودافون كاش.</span><span class="en">Transfer the package price by InstaPay or Vodafone Cash.</span></p></div>
+<div class="step"><h3><span class="ar">صوّر الإيصال</span><span class="en">Screenshot the receipt</span></h3><p><span class="ar">خد لقطة شاشة واضحة لإشعار التحويل.</span><span class="en">Take a clear screenshot of the transfer confirmation.</span></p></div>
+<div class="step"><h3><span class="ar">ابعته على واتساب</span><span class="en">Send it on WhatsApp</span></h3><p><span class="ar">هبعتلك استمارة التقييم ونبدأ نجهز خطتك.</span><span class="en">I will send the assessment form and we start building your plan.</span></p></div>
+</div>
+<div class="pay">
+<div class="pm"><h3>InstaPay</h3><p><span class="ar">تحويل فوري من حسابك البنكي أو بكارت البنك، بدون رسوم.</span><span class="en">Instant, zero-fee transfer from your bank account or card.</span></p>
+<div class="num" style="margin-bottom:14px"><code>drabdelrhmanheiba</code><button class="btn ghost sm" type="button" id="copy2"><span class="ar">نسخ اليوزر</span><span class="en">Copy username</span></button></div>
+<a class="btn" href="https://ipn.eg/S/drabdelrhmanheiba/instapay/1fYr76" target="_blank" rel="noopener"><span class="ar">افتح إنستاباي</span><span class="en">Open InstaPay</span></a></div>
+<div class="pm"><h3>Vodafone Cash</h3><p><span class="ar">حوّل من أي محفظة أو من منافذ فوري.</span><span class="en">Transfer from any mobile wallet or a Fawry outlet.</span></p>
+<div class="num"><code>01020407702</code><button class="btn ghost sm" type="button" id="copy"><span class="ar">نسخ الرقم</span><span class="en">Copy number</span></button></div></div>
+</div>
+<p class="fine"><a class="btn wa" href="#" data-ar="أهلاً كابتن هيبه، أنا حولت قيمة الاشتراك وده إيصال التحويل:" data-en="Hi Captain Heiba, I have transferred the subscription fee. Here is my receipt:"><span class="ar">أكّد الدفع وابعت الإيصال على واتساب</span><span class="en">Confirm payment and send receipt on WhatsApp</span></a></p>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<h2><span class="ar">أسئلة شائعة</span><span class="en">Common questions</span></h2>
+<p class="sub"><span class="ar">لو سؤالك مش هنا، كلمني على واتساب.</span><span class="en">If your question is not here, message me on WhatsApp.</span></p>
+<details><summary><span class="ar">إيه الفرق بين المتقدمة و VIP؟</span><span class="en">What is the difference between Advanced and VIP?</span></summary><p><span class="ar">الاتنين فيهم خطة تمرين وتغذية مخصصة ومتابعة مع كابتن هيبه. باقة VIP بتزود مكالمات هاتف وفيديو مباشرة وأولوية يومية.</span><span class="en">Both include a custom workout and diet plan with follow-up from Captain Heiba. VIP adds direct phone and video calls and priority daily access.</span></p></details>
+<details><summary><span class="ar">ازاي بتتم المتابعة الأسبوعية؟</span><span class="en">How does the weekly follow-up work?</span></summary><p><span class="ar">بتبعتلي وزنك وقياساتك وصورك كل أسبوع، وأراجعها وأعدل الخطة لو محتاجة، وأرد على أسئلتك.</span><span class="en">You send your weight, measurements and photos each week. I review them, adjust the plan if needed, and answer your questions.</span></p></details>
+<details><summary><span class="ar">ينفع أغير وجبة في النظام؟</span><span class="en">Can I swap a meal in my diet plan?</span></summary><p><span class="ar">أيوه، الباقات فيها بدائل غذائية وحاسبة عشان تبدل الوجبات بمرونة.</span><span class="en">Yes. The packages include food alternatives and a calculator so you can swap meals flexibly.</span></p></details>
+<details><summary><span class="ar">وسائل الدفع إيه؟</span><span class="en">Which payment methods do you accept?</span></summary><p><span class="ar">إنستاباي وفودافون كاش. بعد التحويل ابعت الإيصال على واتساب.</span><span class="en">InstaPay and Vodafone Cash. After transferring, send the receipt on WhatsApp.</span></p></details>
+</div></section>
+
+<section class="end"><div class="wrap">
+<h2><span class="ar">جاهز تبدأ؟</span><span class="en">Ready to start?</span></h2>
+<p class="sub"><span class="ar">ابعتلي رسالة وهنبدأ بخطتك.</span><span class="en">Send me a message and we will start on your plan.</span></p>
+<a class="btn wa" href="#" data-ar="أهلاً كابتن هيبه، عايز أبدأ معاك." data-en="Hi Captain Heiba, I want to start coaching with you."><span class="ar">ابدأ على واتساب</span><span class="en">Start on WhatsApp</span></a>
+</div></section>
+</main>
+<footer><div class="wrap"><span class="ar">© 2026 كابتن هيبه. النتائج بتختلف من شخص لآخر حسب الالتزام ونقطة البداية.</span><span class="en">© 2026 Captain Heiba. Results vary by person depending on commitment and starting point.</span></div></footer>
+<div class="toast" id="toast" role="status"></div>
+<script>
+(function(){
+var h=document.documentElement,PH="201201990873";
+function setLang(l){h.lang=l;h.dir=l==="ar"?"rtl":"ltr";
+document.querySelectorAll(".wa").forEach(function(a){var m=a.getAttribute("data-"+l);a.href="https://wa.me/"+PH+"?text="+encodeURIComponent(m||"");if(a.getAttribute("href").indexOf("#payment")===0){}});
+try{localStorage.setItem("lang",l)}catch(e){}}
+var s="ar";try{s=localStorage.getItem("lang")||"ar"}catch(e){}
+setLang(s==="en"?"en":"ar");
+document.getElementById("lang").addEventListener("click",function(){setLang(h.lang==="ar"?"en":"ar")});
+document.getElementById("copy").addEventListener("click",function(){
+var t=document.getElementById("toast"),ok=h.lang==="ar"?"تم نسخ الرقم":"Number copied";
+function done(){t.textContent=ok;t.classList.add("on");setTimeout(function(){t.classList.remove("on")},1800)}
+try{navigator.clipboard.writeText("01020407702").then(done,done)}catch(e){done()}});
+var $=function(i){return document.getElementById(i)},sel={sex:$("c-sex"),act:$("c-act"),goal:$("c-goal")},ran=false,AF=[1.2,1.375,1.55,1.725];
+var OP={sex:{ar:["ذكر","أنثى"],en:["Male","Female"]},act:{ar:["قليل الحركة (شغل مكتبي، بدون تمرين)","خفيف (تمرين 1-3 أيام)","متوسط (تمرين 3-5 أيام)","عالي (تمرين 6-7 أيام)"],en:["Sedentary (desk job, no training)","Light (1-3 training days)","Moderate (3-5 training days)","High (6-7 training days)"]},goal:{ar:["تخسيس","تثبيت الوزن","تضخيم"],en:["Fat loss","Maintain weight","Muscle gain"]}};
+var TX={ar:{kc:"سعر حراري يومياً",p:"بروتين (جم)",c:"كارب (جم)",f:"دهون (جم)",nt:"تقدير تقريبي بمعادلة Mifflin-St Jeor، مش بديل عن خطة مخصصة أو استشارة طبية.",b:"ابعت أرقامي لكابتن هيبه",e:"راجع الأرقام: السن من 14 لـ 80، الوزن من 30 لـ 250 كجم، الطول من 120 لـ 230 سم.",t:"نتيجتك",m:"أهلاً كابتن هيبه، حسبت احتياجي اليومي: "},en:{kc:"kcal per day",p:"Protein (g)",c:"Carbs (g)",f:"Fat (g)",nt:"A rough estimate using the Mifflin-St Jeor equation. It does not replace a custom plan or medical advice.",b:"Send my numbers to Captain Heiba",e:"Check your numbers: age 14-80, weight 30-250 kg, height 120-230 cm.",t:"Your result",m:"Hi Captain Heiba, I calculated my daily needs: "}};
+function fill(){var l=h.lang;Object.keys(sel).forEach(function(k){var v=sel[k].selectedIndex;sel[k].innerHTML="";OP[k][l].forEach(function(t,i){var o=document.createElement("option");o.value=i;o.textContent=t;sel[k].appendChild(o)});sel[k].selectedIndex=v<0?(k==="act"?1:0):v})}
+function calc(){ran=true;var l=h.lang,T=TX[l],o=$("c-out"),a=+$("c-age").value,w=+$("c-w").value,ht=+$("c-h").value,fm=sel.sex.value==="1";
+if(!(a>=14&&a<=80&&w>=30&&w<=250&&ht>=120&&ht<=230)){o.innerHTML="<p class=\"err\">"+T.e+"</p>";return}
+var g=+sel.goal.value,bmr=10*w+6.25*ht-5*a+(fm?-161:5),tdee=bmr*AF[sel.act.value],cal=Math.max(tdee*(g===0?.8:g===2?1.1:1),fm?1200:1500),p=w*(g===0?2.2:g===2?2:1.8),fa=cal*.25/9,cb=Math.max((cal-p*4-fa*9)/4,0),bmi=w/Math.pow(ht/100,2),R=Math.round;
+cal=R(cal/10)*10;p=R(p);fa=R(fa);cb=R(cb);
+var msg=T.m+cal+(l==="ar"?" سعر، بروتين ":" kcal, protein ")+p+"g, carbs "+cb+"g, fat "+fa+"g. "+(l==="ar"?"عايز خطة مخصصة.":"I want a custom plan.");
+o.innerHTML="<h3>"+T.t+"</h3><div class=\"tiles\"><div class=\"tile\"><b>"+cal+"</b><span>"+T.kc+"</span></div><div class=\"tile\"><b>"+p+"</b><span>"+T.p+"</span></div><div class=\"tile\"><b>"+cb+"</b><span>"+T.c+"</span></div><div class=\"tile\"><b>"+fa+"</b><span>"+T.f+"</span></div></div><p class=\"nt\">BMR "+R(bmr)+" | TDEE "+R(tdee)+" | BMI "+bmi.toFixed(1)+"<br>"+T.nt+"</p><a class=\"btn\" target=\"_blank\" rel=\"noopener\" href=\"https://wa.me/"+PH+"?text="+encodeURIComponent(msg)+"\">"+T.b+"</a>"}
+fill();$("c-go").addEventListener("click",calc);
+$("copy2").addEventListener("click",function(){var t=$("toast"),ok=h.lang==="ar"?"تم نسخ اليوزر":"Username copied";function d(){t.textContent=ok;t.classList.add("on");setTimeout(function(){t.classList.remove("on")},1800)}try{navigator.clipboard.writeText("drabdelrhmanheiba").then(d,d)}catch(e){d()}});
+new MutationObserver(function(){fill();if(ran)calc()}).observe(h,{attributes:true,attributeFilter:["lang"]});
+})();
+</script>
+</body>
+</html>
